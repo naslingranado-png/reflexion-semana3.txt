@@ -1,1 +1,2 @@
-# reflexion-semana3.txt
+reflexion-semana3.txt
+El uso de herramientas como Git es fundamental en el desarrollo de software porque permite llevar un control organizado de todos los cambios que se realizan en un proyecto. Gracias a esto, los desarrolladores pueden ver el historial, corregir errores y volver a versiones anteriores si algo falla. Además, facilita el trabajo en equipo, ya que varias personas pueden colaborar sin perder información. Git también ayuda a mantener la trazabilidad, es decir, saber quién hizo cada cambio y por qué. Esto mejora la organización, la seguridad y la calidad del proyecto. En conclusión, usar Git no solo optimiza el trabajo, sino que también evita problemas y pérdidas de información.
